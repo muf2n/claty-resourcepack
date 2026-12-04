@@ -1,0 +1,723 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:diamond_sword": [
+      {
+        "type": "definition",
+        "model": "claty:katana_sakura",
+        "bedrock_identifier": "claty:katana_sakura",
+        "display_name": "Sakura-Katana",
+        "bedrock_options": {
+          "icon": "claty.katana_sakura",
+          "allow_offhand": true,
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:netherite_sword": [
+      {
+        "type": "definition",
+        "model": "claty:katana_oni",
+        "bedrock_identifier": "claty:katana_oni",
+        "display_name": "Oni-Katana",
+        "bedrock_options": {
+          "icon": "claty.katana_oni",
+          "allow_offhand": true,
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:iron_sword": [
+      {
+        "type": "definition",
+        "model": "claty:tengu_faecher",
+        "bedrock_identifier": "claty:tengu_faecher",
+        "display_name": "Tengu-Fächer",
+        "bedrock_options": {
+          "icon": "claty.tengu_faecher",
+          "allow_offhand": true,
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:kunai",
+        "bedrock_identifier": "claty:kunai",
+        "display_name": "Kunai",
+        "bedrock_options": {
+          "icon": "claty.kunai",
+          "allow_offhand": true,
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:snowball": [
+      {
+        "type": "definition",
+        "model": "claty:shuriken",
+        "bedrock_identifier": "claty:shuriken",
+        "display_name": "Shuriken",
+        "bedrock_options": {
+          "icon": "claty.shuriken",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:bow": [
+      {
+        "type": "definition",
+        "model": "claty:bogen_sakura",
+        "bedrock_identifier": "claty:bogen_sakura",
+        "display_name": "Sakura-Bogen",
+        "bedrock_options": {
+          "icon": "claty.bogen_sakura",
+          "allow_offhand": true,
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:paper": [
+      {
+        "type": "definition",
+        "model": "claty:maske_oni",
+        "bedrock_identifier": "claty:maske_oni",
+        "display_name": "Oni-Maske",
+        "bedrock_options": {
+          "icon": "claty.maske_oni",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "equipment"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:maske_kitsune",
+        "bedrock_identifier": "claty:maske_kitsune",
+        "display_name": "Kitsune-Maske",
+        "bedrock_options": {
+          "icon": "claty.maske_kitsune",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "equipment"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:hut_kasa",
+        "bedrock_identifier": "claty:hut_kasa",
+        "display_name": "Strohhut (Kasa)",
+        "bedrock_options": {
+          "icon": "claty.hut_kasa",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "equipment"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:abzeichen_vip",
+        "bedrock_identifier": "claty:abzeichen_vip",
+        "display_name": "Rang-Abzeichen VIP",
+        "bedrock_options": {
+          "icon": "claty.abzeichen_vip",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:abzeichen_platin",
+        "bedrock_identifier": "claty:abzeichen_platin",
+        "display_name": "Rang-Abzeichen Platin",
+        "bedrock_options": {
+          "icon": "claty.abzeichen_platin",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:abzeichen_titan",
+        "bedrock_identifier": "claty:abzeichen_titan",
+        "display_name": "Rang-Abzeichen Titan",
+        "bedrock_options": {
+          "icon": "claty.abzeichen_titan",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:abzeichen_elite",
+        "bedrock_identifier": "claty:abzeichen_elite",
+        "display_name": "Rang-Abzeichen Elite",
+        "bedrock_options": {
+          "icon": "claty.abzeichen_elite",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:abzeichen_champion",
+        "bedrock_identifier": "claty:abzeichen_champion",
+        "display_name": "Rang-Abzeichen Champion",
+        "bedrock_options": {
+          "icon": "claty.abzeichen_champion",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:abzeichen_master",
+        "bedrock_identifier": "claty:abzeichen_master",
+        "display_name": "Rang-Abzeichen Master",
+        "bedrock_options": {
+          "icon": "claty.abzeichen_master",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:laterne_papier",
+        "bedrock_identifier": "claty:laterne_papier",
+        "display_name": "Papierlaterne",
+        "bedrock_options": {
+          "icon": "claty.laterne_papier",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:laterne_stein",
+        "bedrock_identifier": "claty:laterne_stein",
+        "display_name": "Steinlaterne",
+        "bedrock_options": {
+          "icon": "claty.laterne_stein",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:torii_klein",
+        "bedrock_identifier": "claty:torii_klein",
+        "display_name": "Kleines Torii",
+        "bedrock_options": {
+          "icon": "claty.torii_klein",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:sitzkissen_zabuton",
+        "bedrock_identifier": "claty:sitzkissen_zabuton",
+        "display_name": "Sitzkissen (Zabuton)",
+        "bedrock_options": {
+          "icon": "claty.sitzkissen_zabuton",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:teeset",
+        "bedrock_identifier": "claty:teeset",
+        "display_name": "Teeset",
+        "bedrock_options": {
+          "icon": "claty.teeset",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:schwebeinsel_mini",
+        "bedrock_identifier": "claty:schwebeinsel_mini",
+        "display_name": "Mini-Schwebeinsel",
+        "bedrock_options": {
+          "icon": "claty.schwebeinsel_mini",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:maneki_neko",
+        "bedrock_identifier": "claty:maneki_neko",
+        "display_name": "Maneki-Neko",
+        "bedrock_options": {
+          "icon": "claty.maneki_neko",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:daruma",
+        "bedrock_identifier": "claty:daruma",
+        "display_name": "Daruma",
+        "bedrock_options": {
+          "icon": "claty.daruma",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:omamori",
+        "bedrock_identifier": "claty:omamori",
+        "display_name": "Omamori",
+        "bedrock_options": {
+          "icon": "claty.omamori",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:kitsune_feuerglocke",
+        "bedrock_identifier": "claty:kitsune_feuerglocke",
+        "display_name": "Kitsune-Feuerglocke",
+        "bedrock_options": {
+          "icon": "claty.kitsune_feuerglocke",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:kirschbluetenzweig",
+        "bedrock_identifier": "claty:kirschbluetenzweig",
+        "display_name": "Kirschblütenzweig",
+        "bedrock_options": {
+          "icon": "claty.kirschbluetenzweig",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:wunschzettel_tanabata",
+        "bedrock_identifier": "claty:wunschzettel_tanabata",
+        "display_name": "Wunschzettel (Tanabata)",
+        "bedrock_options": {
+          "icon": "claty.wunschzettel_tanabata",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:koi_gold",
+        "bedrock_identifier": "claty:koi_gold",
+        "display_name": "Goldener Koi",
+        "bedrock_options": {
+          "icon": "claty.koi_gold",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:booster_fly",
+        "bedrock_identifier": "claty:booster_fly",
+        "display_name": "Fly Booster",
+        "bedrock_options": {
+          "icon": "claty.booster_fly",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:booster_speed",
+        "bedrock_identifier": "claty:booster_speed",
+        "display_name": "Speed Booster",
+        "bedrock_options": {
+          "icon": "claty.booster_speed",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:booster_mining",
+        "bedrock_identifier": "claty:booster_mining",
+        "display_name": "Mining Booster",
+        "bedrock_options": {
+          "icon": "claty.booster_mining",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:tripwire_hook": [
+      {
+        "type": "definition",
+        "model": "claty:schluessel_vote",
+        "bedrock_identifier": "claty:schluessel_vote",
+        "display_name": "Vote-Schlüssel",
+        "bedrock_options": {
+          "icon": "claty.schluessel_vote",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:schluessel_rare",
+        "bedrock_identifier": "claty:schluessel_rare",
+        "display_name": "Rare-Schlüssel",
+        "bedrock_options": {
+          "icon": "claty.schluessel_rare",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:schluessel_myth",
+        "bedrock_identifier": "claty:schluessel_myth",
+        "display_name": "Myth-Schlüssel",
+        "bedrock_options": {
+          "icon": "claty.schluessel_myth",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:gold_ingot": [
+      {
+        "type": "definition",
+        "model": "claty:cash_5k",
+        "bedrock_identifier": "claty:cash_5k",
+        "display_name": "5000$ Item-Cash",
+        "bedrock_options": {
+          "icon": "claty.cash_5k",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:cash_50k",
+        "bedrock_identifier": "claty:cash_50k",
+        "display_name": "50.000€ Item-Cash",
+        "bedrock_options": {
+          "icon": "claty.cash_50k",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:gold_block": [
+      {
+        "type": "definition",
+        "model": "claty:cash_500k",
+        "bedrock_identifier": "claty:cash_500k",
+        "display_name": "500.000€ Item-Cash",
+        "bedrock_options": {
+          "icon": "claty.cash_500k",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:cash_50m",
+        "bedrock_identifier": "claty:cash_50m",
+        "display_name": "50.000.000€ Item-Cash (HAUPTGEWINN)",
+        "bedrock_options": {
+          "icon": "claty.cash_50m",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:end_portal_frame": [
+      {
+        "type": "definition",
+        "model": "claty:rand_admin",
+        "bedrock_identifier": "claty:rand_admin",
+        "display_name": "Admin-Rand (Markwert: 25.000.000€)",
+        "bedrock_options": {
+          "icon": "claty.rand_admin",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:obsidian": [
+      {
+        "type": "definition",
+        "model": "claty:rand_obsidian",
+        "bedrock_identifier": "claty:rand_obsidian",
+        "display_name": "Obsidian-Rand",
+        "bedrock_options": {
+          "icon": "claty.rand_obsidian",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:iron_helmet": [
+      {
+        "type": "definition",
+        "model": "claty:odin_helm",
+        "bedrock_identifier": "claty:odin_helm",
+        "display_name": "Odins Helm",
+        "bedrock_options": {
+          "icon": "claty.odin_helm",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items",
+          "protection_value": 2
+        }
+      }
+    ],
+    "minecraft:iron_chestplate": [
+      {
+        "type": "definition",
+        "model": "claty:odin_brustplatte",
+        "bedrock_identifier": "claty:odin_brustplatte",
+        "display_name": "Odins Brustplatte",
+        "bedrock_options": {
+          "icon": "claty.odin_brustplatte",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items",
+          "protection_value": 6
+        }
+      }
+    ],
+    "minecraft:iron_leggings": [
+      {
+        "type": "definition",
+        "model": "claty:odin_hose",
+        "bedrock_identifier": "claty:odin_hose",
+        "display_name": "Odins Hose",
+        "bedrock_options": {
+          "icon": "claty.odin_hose",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items",
+          "protection_value": 5
+        }
+      }
+    ],
+    "minecraft:iron_boots": [
+      {
+        "type": "definition",
+        "model": "claty:odin_schuhe",
+        "bedrock_identifier": "claty:odin_schuhe",
+        "display_name": "Odins Schuhe",
+        "bedrock_options": {
+          "icon": "claty.odin_schuhe",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items",
+          "protection_value": 2
+        }
+      }
+    ],
+    "minecraft:nether_star": [
+      {
+        "type": "definition",
+        "model": "claty:gamepass_level",
+        "bedrock_identifier": "claty:gamepass_level",
+        "display_name": "GamePass +1 Level",
+        "bedrock_options": {
+          "icon": "claty.gamepass_level",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:blaze_powder": [
+      {
+        "type": "definition",
+        "model": "claty:perk_feuer",
+        "bedrock_identifier": "claty:perk_feuer",
+        "display_name": "Perk: Feuerresistenz",
+        "bedrock_options": {
+          "icon": "claty.perk_feuer",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:sugar": [
+      {
+        "type": "definition",
+        "model": "claty:perk_speed",
+        "bedrock_identifier": "claty:perk_speed",
+        "display_name": "Perk: Schnelligkeit",
+        "bedrock_options": {
+          "icon": "claty.perk_speed",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:phantom_membrane": [
+      {
+        "type": "definition",
+        "model": "claty:perk_schlaflos",
+        "bedrock_identifier": "claty:perk_schlaflos",
+        "display_name": "Perk: Schlaflosigkeit",
+        "bedrock_options": {
+          "icon": "claty.perk_schlaflos",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:gold_nugget": [
+      {
+        "type": "definition",
+        "model": "claty:coins_klein",
+        "bedrock_identifier": "claty:coins_klein",
+        "display_name": "1.000 Coins",
+        "bedrock_options": {
+          "icon": "claty.coins_klein",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "claty:coins_gross",
+        "bedrock_identifier": "claty:coins_gross",
+        "display_name": "2.500 Coins",
+        "bedrock_options": {
+          "icon": "claty.coins_gross",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:experience_bottle": [
+      {
+        "type": "definition",
+        "model": "claty:xp_flaschen",
+        "bedrock_identifier": "claty:xp_flaschen",
+        "display_name": "16x XP-Flaschen",
+        "bedrock_options": {
+          "icon": "claty.xp_flaschen",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:golden_apple": [
+      {
+        "type": "definition",
+        "model": "claty:goldaepfel",
+        "bedrock_identifier": "claty:goldaepfel",
+        "display_name": "3x Goldäpfel",
+        "bedrock_options": {
+          "icon": "claty.goldaepfel",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:shulker_box": [
+      {
+        "type": "definition",
+        "model": "claty:kiste_posaidon",
+        "bedrock_identifier": "claty:kiste_posaidon",
+        "display_name": "PosaiDon",
+        "bedrock_options": {
+          "icon": "claty.kiste_posaidon",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:chest": [
+      {
+        "type": "definition",
+        "model": "claty:kiste_vote",
+        "bedrock_identifier": "claty:kiste_vote",
+        "display_name": "Vote Crate",
+        "bedrock_options": {
+          "icon": "claty.kiste_vote",
+          "allow_offhand": true,
+          "display_handheld": false,
+          "creative_category": "items"
+        }
+      }
+    ]
+  }
+}
